@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="SiteShare — compartilhe e baixe o gerador de site em Python. Visualize o código, copie e baixe com estilo." />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <title>Compartilhar Script — Gerador de Site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">⚡</div>
+      <div>
+        <h1>SiteShare</h1>
+        <p class="tag">Compartilhe seu script com estilo</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="hero">
+    <section class="card preview">
+      <h2>Gerador de Site — Script Python</h2>
+      <p class="lead">Este é o script original que gera um site simples a partir de respostas no terminal. Você pode visualizar, copiar ou baixar o arquivo.</p>
+
+      <div class="controls">
+        <button id="downloadBtn" class="btn primary">Baixar Script (.py)</button>
+        <button id="copyBtn" class="btn outline">Copiar para área de transferência</button>
+        <button id="toggleBtn" class="btn ghost">Mostrar código</button>
+      </div>
+
+      <div id="codeWrap" class="code-wrap hidden">
+        <label class="small">Conteúdo do arquivo <code>site_generator.py</code>:</label>
+        <pre id="codeBlock" class="code"></pre>
+      </div>
+
+      <p class="footer-note">Formato .py pronto para executar em qualquer máquina com Python. (Ex.: <code>python site_generator.py</code>)</p>
+    </section>
+
+    <aside class="card info">
+      <h3>Instruções</h3>
+      <ol>
+        <li>Pressione <strong>Baixar Script</strong> para salvar o arquivo.</li>
+        <li>Abra o terminal e rode <code>python site_generator.py</code>.</li>
+        <li>Responda às perguntas e o site será gerado na pasta <code>meu_site</code>.</li>
+      </ol>
+      <p class="muted">O script é simples e seguro. Edite por sua conta se desejar customizações.</p>
+    </aside>
+  </main>
+
+  <footer class="bottom">
+    <small>Feito por Isllan(um Dev preguiçoso)☕ • JavaScript</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
